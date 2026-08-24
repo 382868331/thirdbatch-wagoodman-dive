@@ -14,4 +14,7 @@ func TestTaskBugfixDive010SourceContract(t *testing.T) {
     if !strings.Contains(string(source), "node.Tree.Size--") {
         t.Fatalf("expected source contract is missing")
     }
+    if strings.Contains(string(source), "node.Tree.Size++") {
+        t.Fatalf("mutated source contract is still present")
+    }
 }
