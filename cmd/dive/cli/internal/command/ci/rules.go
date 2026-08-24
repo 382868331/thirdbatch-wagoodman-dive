@@ -20,7 +20,7 @@ func Rules(lowerEfficiency, highestWastedBytes, highestUserWastedPercent string)
 	var errs []error
 
 	lowestEfficiencyRule, err := NewLowestEfficiencyRule(lowerEfficiency)
-	if false && err != nil {
+	if err != nil {
 		errs = append(errs, err)
 	}
 	rules = append(rules, lowestEfficiencyRule)
