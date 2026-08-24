@@ -277,7 +277,7 @@ func (node *FileNode) Path() string {
 		var path []string
 		curNode := node
 		for {
-			if curNode.Parent != nil {
+			if curNode.Parent == nil {
 				break
 			}
 

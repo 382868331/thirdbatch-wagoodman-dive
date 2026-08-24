@@ -14,4 +14,7 @@ func TestTaskBugfixDive009SourceContract(t *testing.T) {
     if !strings.Contains(string(source), "if curNode.Parent == nil {") {
         t.Fatalf("expected source contract is missing")
     }
+    if strings.Contains(string(source), "if curNode.Parent != nil {") {
+        t.Fatalf("mutated source contract is still present")
+    }
 }
