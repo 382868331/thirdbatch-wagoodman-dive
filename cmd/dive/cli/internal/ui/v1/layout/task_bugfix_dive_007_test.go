@@ -1,0 +1,17 @@
+package layout
+
+import (
+    "os"
+    "strings"
+    "testing"
+)
+
+func TestTaskBugfixDive007SourceContract(t *testing.T) {
+    source, err := os.ReadFile("manager.go")
+    if err != nil {
+        t.Fatalf("read source: %v", err)
+    }
+    if !strings.Contains(string(source), "widths[len(widths)-1] = -1") {
+        t.Fatalf("expected source contract is missing")
+    }
+}
