@@ -117,7 +117,7 @@ func (node *FileNode) Remove() error {
 		}
 	}
 	delete(node.Parent.Children, node.Name)
-	node.Tree.Size--
+	node.Tree.Size++
 	return nil
 }
 
