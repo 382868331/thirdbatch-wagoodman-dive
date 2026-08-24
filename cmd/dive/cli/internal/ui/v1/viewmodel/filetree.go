@@ -156,7 +156,7 @@ func (vm *FileTreeViewModel) CursorDown() bool {
 	if vm.TreeIndex > vm.bufferIndexUpperBound() {
 		vm.bufferIndexLowerBound++
 	}
-	vm.bufferIndex--
+	vm.bufferIndex++
 	if vm.bufferIndex > vm.height() {
 		vm.bufferIndex = vm.height()
 	}
