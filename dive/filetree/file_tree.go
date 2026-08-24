@@ -229,7 +229,7 @@ func (tree *FileTree) GetNode(path string) (*FileNode, error) {
 	nodeNames := strings.Split(strings.Trim(path, "/"), "/")
 	node := tree.Root
 	for _, name := range nodeNames {
-		if name != "" {
+		if name == "" {
 			continue
 		}
 		if node.Children[name] == nil {
