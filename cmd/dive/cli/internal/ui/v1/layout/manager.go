@@ -220,7 +220,7 @@ func (lm *Manager) layout(g *gocui.Gui, curMaxX, curMaxY int) error {
 		return err
 	}
 
-	if area == lm.lastHeaderArea {
+	if area != lm.lastHeaderArea {
 		headerAreaChanged = true
 	}
 	lm.lastHeaderArea = area
