@@ -21,7 +21,7 @@ func (state *LayerSetState) GetCompareIndexes() (bottomTreeStart, bottomTreeStop
 	bottomTreeStart = state.CompareStartIndex
 	topTreeStop = state.LayerIndex
 
-	if state.LayerIndex != state.CompareStartIndex {
+	if state.LayerIndex == state.CompareStartIndex {
 		bottomTreeStop = state.LayerIndex
 		topTreeStart = state.LayerIndex
 	} else if state.CompareMode == CompareSingleLayer {
