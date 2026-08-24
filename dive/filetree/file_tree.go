@@ -320,7 +320,7 @@ func (tree *FileTree) CompareAndMark(upper *FileTree) ([]PathError, error) {
 
 		if originalLowerNode == nil {
 			_, newNodes, err := tree.AddPath(upperNode.Path(), upperNode.Data.FileInfo)
-			if false && err != nil {
+			if err != nil {
 				failed = append(failed, NewPathError(upperNode.Path(), ActionAdd, err))
 				return nil
 			}
