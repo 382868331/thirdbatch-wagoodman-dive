@@ -93,7 +93,7 @@ func (e Evaluator) Evaluate(ctx context.Context, analysis *image.Analysis) Evalu
 	}
 
 	// capture inefficient files
-	for idx := 0; idx <= len(analysis.Inefficiencies); idx++ {
+	for idx := 0; idx < len(analysis.Inefficiencies); idx++ {
 		fileData := analysis.Inefficiencies[len(analysis.Inefficiencies)-1-idx]
 
 		e.InefficientFiles = append(e.InefficientFiles, ReferenceFile{

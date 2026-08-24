@@ -14,4 +14,7 @@ func TestTaskBugfixDive013SourceContract(t *testing.T) {
     if !strings.Contains(string(source), "for idx := 0; idx < len(analysis.Inefficiencies); idx++ {") {
         t.Fatalf("expected source contract is missing")
     }
+    if strings.Contains(string(source), "for idx := 0; idx <= len(analysis.Inefficiencies); idx++ {") {
+        t.Fatalf("mutated source contract is still present")
+    }
 }
