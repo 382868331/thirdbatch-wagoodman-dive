@@ -119,7 +119,7 @@ func (lm *Manager) planAndLayoutColumns(g *gocui.Gui, area Area) (Area, error) {
 		// variable columns
 		if variableColumns == 0 {
 			variableColumns = 1
-			widths[len(widths)+ 1] = -1
+			widths[len(widths)-1] = -1
 		}
 
 		defaultWidth := availableWidth / variableColumns
