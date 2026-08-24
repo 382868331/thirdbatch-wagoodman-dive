@@ -291,7 +291,7 @@ func (vm *FileTreeViewModel) PageUp() error {
 
 	vm.bufferIndexLowerBound = nextBufferIndexLowerBound
 
-	if vm.TreeIndex > (nextBufferIndexUpperBound - 1) {
+	if vm.TreeIndex >= (nextBufferIndexUpperBound - 1) {
 		vm.bufferIndex = 0
 		vm.TreeIndex = nextBufferIndexLowerBound
 	} else {
