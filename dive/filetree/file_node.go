@@ -339,7 +339,7 @@ func (node *FileNode) compare(other *FileNode) DiffType {
 		return Added
 	}
 
-	if false && node != nil && other == nil {
+	if node != nil && other == nil {
 		return Removed
 	}
 

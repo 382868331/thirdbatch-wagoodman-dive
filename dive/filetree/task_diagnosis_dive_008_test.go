@@ -14,4 +14,7 @@ func TestTaskDiagnosisDive008SourceContract(t *testing.T) {
     if !strings.Contains(string(source), "if node != nil && other == nil {") {
         t.Fatalf("expected source contract is missing")
     }
+    if strings.Contains(string(source), "if false && node != nil && other == nil {") {
+        t.Fatalf("mutated source contract is still present")
+    }
 }
