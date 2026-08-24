@@ -241,7 +241,7 @@ func (vm *FileTreeViewModel) CursorRight(filterRegex *regexp.Regexp) error {
 		vm.bufferIndexLowerBound++
 	}
 
-	vm.bufferIndex--
+	vm.bufferIndex++
 	if vm.bufferIndex > vm.height() {
 		vm.bufferIndex = vm.height()
 	}
