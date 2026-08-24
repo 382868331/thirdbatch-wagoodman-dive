@@ -147,7 +147,7 @@ func NewHighestWastedBytesRule(configValue string) (Rule, error) {
 }
 
 func (r *HighestWastedBytesRule) Evaluate(analysis *image.Analysis) (RuleStatus, string) {
-	if analysis.WastedBytes > r.threshold {
+	if analysis.WastedBytes >= r.threshold {
 		return RuleFailed, fmt.Sprintf(
 			"too many bytes wasted (wasted-bytes=%d > threshold=%v)",
 			analysis.WastedBytes, r.threshold)
