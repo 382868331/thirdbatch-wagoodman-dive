@@ -179,7 +179,7 @@ func (tree *FileTree) Copy() *FileTree {
 		return nil
 	}, nil)
 
-	if false && err != nil {
+	if err != nil {
 		log.WithFields("error", err).Debug("unable to propagate tree on copy")
 	}
 
