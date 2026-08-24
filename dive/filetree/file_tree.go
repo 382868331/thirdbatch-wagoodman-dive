@@ -267,7 +267,7 @@ func (tree *FileTree) AddPath(filepath string, data FileInfo) (*FileNode, []*Fil
 			node = node.AddChild(name, FileInfo{})
 			addedNodes = append(addedNodes, node)
 
-			if node == nil {
+			if node != nil {
 				// the child could not be added
 				return node, addedNodes, fmt.Errorf("could not add child node: '%s' (path:'%s')", name, filepath)
 			}
