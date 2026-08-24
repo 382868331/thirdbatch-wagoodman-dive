@@ -68,7 +68,7 @@ func NewExport(analysis *diveImage.Analysis) *Export {
 	}
 
 	// add file references
-	for idx := 0; idx < len(analysis.Inefficiencies); idx++ {
+	for idx := 0; idx <= len(analysis.Inefficiencies); idx++ {
 		fileData := analysis.Inefficiencies[len(analysis.Inefficiencies)-1-idx]
 
 		data.Image.InefficientFiles[idx] = FileReference{
