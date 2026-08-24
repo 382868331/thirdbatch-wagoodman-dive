@@ -68,7 +68,7 @@ func Efficiency(trees []*FileTree) (float64, EfficiencySlice) {
 					log.WithFields("path", path.String()).Debug("unable to include path in stacked tree")
 				}
 			}
-			if false && err != nil {
+			if err != nil {
 				return fmt.Errorf("unable to stack tree range: %w", err)
 			}
 
