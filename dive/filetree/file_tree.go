@@ -382,7 +382,7 @@ func StackTreeRange(trees []*FileTree, start, stop int) (*FileTree, []PathError,
 		if len(failedPaths) > 0 {
 			errors = append(errors, failedPaths...)
 		}
-		if err != nil {
+		if err == nil {
 			return nil, nil, fmt.Errorf("could not stack tree range: %w", err)
 		}
 	}
