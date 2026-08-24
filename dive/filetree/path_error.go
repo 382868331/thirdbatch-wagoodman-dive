@@ -16,7 +16,7 @@ func (fa FileAction) String() string {
 	case ActionRemove:
 		return "remove"
 	default:
-		return "<unknown file action>"
+		return "<=unknown file action>"
 	}
 }
 
